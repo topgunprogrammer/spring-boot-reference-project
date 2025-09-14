@@ -1,0 +1,122 @@
+{
+  "info": {
+    "name": "Spring Boot MongoDB CRUD",
+    "_postman_id": "e1d82f9f-5b6e-46f3-9a84-8e05e1b2d999",
+    "description": "Collection for testing Spring Boot MongoDB CRUD API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get list of IDs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mongodb",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb"]
+        }
+      }
+    },
+    {
+      "name": "Get all documents",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mongodb/all",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb", "all"]
+        }
+      }
+    },
+    {
+      "name": "Get by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mongodb/{{id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb", "{{id}}"]
+        }
+      }
+    },
+    {
+      "name": "Create new document",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Alice\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mongodb",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb"]
+        }
+      }
+    },
+    {
+      "name": "Update document",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Bob\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mongodb/{{id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb", "{{id}}"]
+        }
+      }
+    },
+    {
+      "name": "Delete document by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mongodb/{{id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb", "{{id}}"]
+        }
+      }
+    },
+    {
+      "name": "Delete all documents",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mongodb",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mongodb"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "id",
+      "value": "PUT_ID_HERE"
+    }
+  ]
+}

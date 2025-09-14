@@ -1,0 +1,14 @@
+// Connect to Mongo
+use demo_db;
+
+// Create collection for people
+db.createCollection("people");
+
+// Insert a sample document
+db.people.insertOne({
+    "id": 1,
+    "name": "Mohan Ram"
+});
+
+// Verify data
+db.people.find().pretty();

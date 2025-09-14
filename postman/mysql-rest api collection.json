@@ -1,0 +1,102 @@
+{
+  "info": {
+    "name": "MySQL CRUD API",
+    "_postman_id": "mysql-crud-api-collection",
+    "description": "Postman collection for testing MySQL CRUD API endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Items (MySQL)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mysql/items",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mysql", "items"]
+        }
+      }
+    },
+    {
+      "name": "Get Item by ID (MySQL)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mysql/items/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mysql", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "Create Item (MySQL)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"New MySQL Item\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mysql/items",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mysql", "items"]
+        }
+      }
+    },
+    {
+      "name": "Update Item (MySQL)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Updated MySQL Item\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mysql/items/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mysql", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Item by ID (MySQL)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mysql/items/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mysql", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete All Items (MySQL)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/mysql/items",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["mysql", "items"]
+        }
+      }
+    }
+  ]
+}
